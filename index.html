@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAVERA - Catálogo de Ropa</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR -->
+  <header class="bar">
+    <div class="logo-bar">
+      <img src="assets/KAVERA-logo.png" alt="KAVERA logo">
+    </div>
+    <nav class="nav-bar">
+      <ul>
+        <li><a href="#home">Inicio</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#carrusel">Carrusel de Imágenes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-container">
+    <!-- HOME -->
+    <section class="section section-home" id="home">
+      <div class="subtitulo-home">
+        <h2>UNDER WEAR</h2>
+        <p>Estilo que impacta</p>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="section section-catalogo" id="catalogo">
+        <div class="catalogo-texto">
+            <h2>ELEVA TU ESTILO CON KAVERA</h2>
+            <p>Vístete con confianza, vístete con propósito.</p>
+            <button class="btn-catalogo">Mostrar todo</button>
+        </div>
+        
+        <div class="catalogo-grid">
+          <!-- producto 1 -->       
+          <div class="producto-card">
+            <img src="assets/producto-1.webp" alt="CAMISETA">
+            <div class="producto-info">
+              <h3>Camisa Urbana</h3>
+              <span class="precio">$24.99</span>
+              <button class="btn-comprar">Comprar</button>
+            </div>
+          </div>
+          <!-- producto 2 -->
+          <div class="producto-card">
+            <img src="assets/producto-2.jpg" alt="CHAQUETA">
+            <div class="producto-info">
+              <h3>Chaqueta KAVERA</h3>
+              <span class="precio">$39.90</span>
+              <button class="btn-comprar">Comprar</button>
+            </div>
+          </div>
+          <!-- producto 3 -->
+          <div class="producto-card">
+            <img src="assets/producto-3.jpg" alt="PANTALÓN">
+            <div class="producto-info">
+              <h3>Pantalón Casual</h3>
+              <span class="precio">$29.50</span>
+              <button class="btn-comprar">Comprar</button>
+            </div>
+          </div>
+          <!-- producto 4 -->
+          <div class="producto-card">
+            <img src="assets/producto-4.jpg" alt="ZAPATOS">
+            <div class="producto-info">
+              <h3>Zapatos Deportivos</h3>
+              <span class="precio">$49.99</span>
+              <button class="btn-comprar">Comprar</button>
+            </div>
+          </div>
+        </div>
+    </section>
+    <!-- CARRUSEL DE IMÁGENES -->
+    <section class="section section-carrusel" id="carrusel">
+      <div class="carrusel-carousel">
+        <button class="carousel-btn prev">&#10094;</button>
+        <div class="carousel-track-wrapper">
+          <ul class="carousel-track">
+            <li class="carousel-slide"><img src="assets/look1.jpg" alt="Look KAVERA 1"></li>
+            <li class="carousel-slide"><img src="assets/look2.jpg" alt="Look KAVERA 2"></li>
+            <li class="carousel-slide"><img src="assets/look3.jpg" alt="Look KAVERA 3"></li>
+          </ul>
+        </div>
+        <button class="carousel-btn next">&#10095;</button>
+      </div>
+      <div class="carousel-dots"></div>
+    </section>
+
+    <!-- CONTACTO -->
+     <section class="section section-contacto" id="contacto">
+      <h2>QUEREMOS CONOCERTE.</h2>
+      <form class="formulario-contacto">
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="email" placeholder="Tu correo electrónico" required>
+        <textarea placeholder="Tu mensaje..." rows="4" required></textarea>
+        <button type="submit" class="btn-enviar">Enviar mensaje</button>
+      </form>
+    </section>
+    
+    <footer class="footer">
+      <p>&copy; 2025 KAVERA. Simulador de catalogo web.</p>
+      <p>Instagram | TikTok | contacto@kavera.com</p>
+    </footer>
+
+</body>
+</html>
